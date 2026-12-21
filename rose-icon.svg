@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="85%">
+      <stop offset="0" stop-color="#2a0711"/>
+      <stop offset="1" stop-color="#07050a"/>
+    </radialGradient>
+    <radialGradient id="p" cx="42%" cy="28%" r="88%">
+      <stop offset="0" stop-color="#ff9fb4"/>
+      <stop offset=".55" stop-color="#c02a4e"/>
+      <stop offset="1" stop-color="#6d0f24"/>
+    </radialGradient>
+    <radialGradient id="p2" cx="45%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e8607f"/>
+      <stop offset="1" stop-color="#8e1633"/>
+    </radialGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="url(#bg)"/>
+  <g stroke="#3d0715" stroke-width="1.1">
+    <g fill="url(#p)">
+      <ellipse cx="50" cy="30" rx="14" ry="18.5"/>
+      <ellipse cx="50" cy="30" rx="14" ry="18.5" transform="rotate(60 50 50)"/>
+      <ellipse cx="50" cy="30" rx="14" ry="18.5" transform="rotate(120 50 50)"/>
+      <ellipse cx="50" cy="30" rx="14" ry="18.5" transform="rotate(180 50 50)"/>
+      <ellipse cx="50" cy="30" rx="14" ry="18.5" transform="rotate(240 50 50)"/>
+      <ellipse cx="50" cy="30" rx="14" ry="18.5" transform="rotate(300 50 50)"/>
+    </g>
+    <g fill="url(#p2)">
+      <ellipse cx="50" cy="37" rx="10" ry="13" transform="rotate(30 50 50)"/>
+      <ellipse cx="50" cy="37" rx="10" ry="13" transform="rotate(90 50 50)"/>
+      <ellipse cx="50" cy="37" rx="10" ry="13" transform="rotate(150 50 50)"/>
+      <ellipse cx="50" cy="37" rx="10" ry="13" transform="rotate(210 50 50)"/>
+      <ellipse cx="50" cy="37" rx="10" ry="13" transform="rotate(270 50 50)"/>
+      <ellipse cx="50" cy="37" rx="10" ry="13" transform="rotate(330 50 50)"/>
+    </g>
+    <g fill="url(#p2)">
+      <ellipse cx="50" cy="42" rx="6.2" ry="8.4" transform="rotate(15 50 50)"/>
+      <ellipse cx="50" cy="42" rx="6.2" ry="8.4" transform="rotate(87 50 50)"/>
+      <ellipse cx="50" cy="42" rx="6.2" ry="8.4" transform="rotate(159 50 50)"/>
+      <ellipse cx="50" cy="42" rx="6.2" ry="8.4" transform="rotate(231 50 50)"/>
+      <ellipse cx="50" cy="42" rx="6.2" ry="8.4" transform="rotate(303 50 50)"/>
+    </g>
+  </g>
+  <circle cx="50" cy="50" r="5.5" fill="#4a0918"/>
+  <path d="M46 50a4.5 4.5 0 0 1 7.5-3.4 3.6 3.6 0 0 1-5.6 4.6" fill="none" stroke="#ffd9e2" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+</svg>
